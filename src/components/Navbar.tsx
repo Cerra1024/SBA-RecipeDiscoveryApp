@@ -19,7 +19,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <Link className="logo" to="/">
-        Recipe Discovery
+        Discover Your Taste
       </Link>
 
       <nav>
